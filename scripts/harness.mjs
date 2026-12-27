@@ -17,7 +17,7 @@ const fingerprint = () => {
   return hash.digest('hex');
 };
 const major = Number(process.versions.node.split('.')[0]);
-if (major !== 22 || Number(process.versions.node.split('.')[1]) < 12) throw new Error('Node.js 22.12以降の22系を使用してください。');
+if (major !== 26 && (major !== 22 || Number(process.versions.node.split('.')[1]) < 12)) throw new Error('Node.js 26系または22.12以降の22系を使用してください。');
 for (const file of ['README.md', 'package.json', 'package-lock.json', 'vite.config.js']) if (!existsSync(file)) throw new Error(`Missing ${file}`);
 console.log(`Node ${process.version}\n${run('git', ['status', '--short', '--branch'], true)}`);
 if (mode === 'check') {

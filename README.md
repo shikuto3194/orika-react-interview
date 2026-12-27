@@ -49,7 +49,7 @@ npm run build
 
 ## 性能改善とローカル検証（2026-10-08）
 
-Node.js 22.12以降の22系を使用。
+Node.js 26系または22.12以降の22系を使用。
 
 ```sh
 npm ci --ignore-scripts
